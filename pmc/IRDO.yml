@@ -1,0 +1,195 @@
+Segments:
+  - ID: 0x0
+    Name: ARM9
+    Type: EXECUTABLE
+  - ID: 0x1
+    Name: 162
+    Type: OVERLAY
+  - ID: 0x2
+    Name: 331
+    Type: OVERLAY
+
+Symbols:
+  - Name: SaveControl_GetInstance
+    Segment: 0x0
+    Address: 0x20072FD
+  - Name: SaveControl_IsDataAlreadyPresent
+    Segment: 0x0
+    Address: 0x2007469
+  - Name: getTrainerCardBlkAddress
+    Segment: 0x0
+    Address: 0x2008DD1
+  - Name: getTrainerGameInfoAddress
+    Segment: 0x0
+    Address: 0x200C839
+  - Name: getCGearDataBlkAddress
+    Segment: 0x0
+    Address: 0x200EF85
+  - Name: getKeyInfoSaveBlk
+    Segment: 0x0
+    Address: 0x20104A5
+  - Name: AssertFailErrorDisp
+    Segment: 0x0
+    Address: 0x2012111
+  - Name: getConstDataBlock
+    Segment: 0x0
+    Address: 0x2017A5D
+  - Name: GFL_HeapCreateChild
+    Segment: 0x0
+    Address: 0x203A189
+  - Name: GFL_HeapFree
+    Segment: 0x0
+    Address: 0x203A279
+  - Name: GFL_ProcInitSubsystem
+    Segment: 0x0
+    Address: 0x203AB19
+  - Name: GFL_OvlUnload
+    Segment: 0x0
+    Address: 0x203CDF5
+  - Name: GFL_OvlLoad
+    Segment: 0x0
+    Address: 0x203CE39
+  - Name: finit
+    Segment: 0x0
+    Address: 0x2070CA9
+  - Name: romfs_fclose
+    Segment: 0x0
+    Address: 0x2070DE1
+  - Name: romfs_fgetsize
+    Segment: 0x0
+    Address: 0x2070DED
+  - Name: romfs_fseek
+    Segment: 0x0
+    Address: 0x2070E55
+  - Name: romfs_fread
+    Segment: 0x0
+    Address: 0x2070E6D
+  - Name: romfs_fopen
+    Segment: 0x0
+    Address: 0x2070ECD
+  - Name: sys_memset
+    Segment: 0x0
+    Address: 0x20787D4
+  - Name: memset
+    Segment: 0x0
+    Address: 0x20839FC
+  - Name: vsnprintf
+    Segment: 0x0
+    Address: 0x2085B18
+  - Name: strlen
+    Segment: 0x0
+    Address: 0x2085DC8
+  - Name: strcpy
+    Segment: 0x0
+    Address: 0x2085DE4
+  - Name: __aeabi_dadd
+    Segment: 0x0
+    Address: 0x208C250
+  - Name: __aeabi_dmul
+    Segment: 0x0
+    Address: 0x208C934
+  - Name: __aeabi_d2f
+    Segment: 0x0
+    Address: 0x208CC98
+  - Name: __aeabi_i2d
+    Segment: 0x0
+    Address: 0x208CD9C
+  - Name: __aeabi_ui2d
+    Segment: 0x0
+    Address: 0x208CDDC
+  - Name: __aeabi_dcmpge
+    Segment: 0x0
+    Address: 0x208CE18
+  - Name: __aeabi_dcmpgt
+    Segment: 0x0
+    Address: 0x208CEB0
+  - Name: __aeabi_dcmple
+    Segment: 0x0
+    Address: 0x208CF48
+  - Name: __aeabi_dcmplt
+    Segment: 0x0
+    Address: 0x208CFEC
+  - Name: __aeabi_dcmpeq
+    Segment: 0x0
+    Address: 0x208D088
+  - Name: __aeabi_cfcmpeq
+    Segment: 0x0
+    Address: 0x208D1FC
+  - Name: __aeabi_cfcmple
+    Segment: 0x0
+    Address: 0x208D2C0
+  - Name: __aeabi_f2d
+    Segment: 0x0
+    Address: 0x208D31C
+  - Name: __aeabi_i2f
+    Segment: 0x0
+    Address: 0x208D3A0
+  - Name: __aeabi_ui2f
+    Segment: 0x0
+    Address: 0x208D3E8
+  - Name: __aeabi_ldivmod
+    Segment: 0x0
+    Address: 0x208D440
+  - Name: __aeabi_uldivmod
+    Segment: 0x0
+    Address: 0x208D5F0
+  - Name: __aeabi_uldivmod_impl
+    Segment: 0x0
+    Address: 0x208D604
+  - Name: __aeabi_lmul
+    Segment: 0x0
+    Address: 0x208D638
+  - Name: __aeabi_llsl
+    Segment: 0x0
+    Address: 0x208D658
+  - Name: __aeabi_idivmod
+    Segment: 0x0
+    Address: 0x208D688
+  - Name: __aeabi_uidivmod
+    Segment: 0x0
+    Address: 0x208D894
+  - Name: __aeabi_uidiv
+    Segment: 0x0
+    Address: 0x208D894
+  - Name: __aeabi_uidivmod_impl
+    Segment: 0x0
+    Address: 0x208D89C
+  - Name: __aeabi_f2iz
+    Segment: 0x0
+    Address: 0x208DA78
+  - Name: __aeabi_f2uiz
+    Segment: 0x0
+    Address: 0x208DAAC
+  - Name: __aeabi_d2iz
+    Segment: 0x0
+    Address: 0x208DAEC
+  - Name: __aeabi_d2ulz
+    Segment: 0x0
+    Address: 0x208DB38
+  - Name: __aeabi_fmul
+    Segment: 0x0
+    Address: 0x208DD60
+  - Name: __aeabi_fadd
+    Segment: 0x0
+    Address: 0x208DF40
+  - Name: __aeabi_frsub
+    Segment: 0x0
+    Address: 0x208E164
+  - Name: __aeabi_fsub
+    Segment: 0x0
+    Address: 0x208E170
+  - Name: __aeabi_fdiv
+    Segment: 0x0
+    Address: 0x208E3F4
+  - Name: __aeabi_ddiv
+    Segment: 0x0
+    Address: 0x208E7C4
+  - Name: START_MENU_PROC_FUNCTIONS
+    Segment: 0x1
+    Address: 0x21A17A4
+  - Name: SaveOutside_Init
+    Segment: 0x2
+    Address: 0x21BEA61
+  - Name: SaveOutside_GetKeyBlk
+    Segment: 0x2
+    Address: 0x21BEEC1

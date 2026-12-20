@@ -1,0 +1,18 @@
+# Build files
+build/
+
+# Development files
+venv/
+__pycache__/
+export_romfs.sh
+make.sh
+include/*.yml
+
+# Tools
+tools/*.jar
+
+# MacOS
+.DS_Store
+
+# Testing
+testing/

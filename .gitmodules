@@ -1,0 +1,13 @@
+[submodule "include/swan"]
+	path = externals/swan
+	url = https://github.com/MCMi460/swan
+	branch = c-fix
+[submodule "include/ExtLib"]
+	path = externals/ExtLib
+	url = https://github.com/HelloOO7/ExtLib
+[submodule "include/libRPM"]
+	path = externals/libRPM
+	url = https://github.com/HelloOO7/libRPM
+[submodule "externals/PMC"]
+	path = externals/PMC
+	url = https://github.com/ds-pokemon-hacking/PMC
