@@ -10,8 +10,8 @@
     __asm__(".globl " #alias "\n\t.equ " #alias ", " #target);
 
 #define INLINE __attribute__((always_inline)) inline
-#define ARM __attribute__((target("arm"))) __attribute__ ((noinline))
-#define THUMB __attribute__((target("thumb"))) __attribute__ ((noinline))
+#define ARM __attribute__((target("arm"), noinline))
+#define THUMB __attribute__((target("thumb"), noinline))
 
 namespace Util {
     void Printf(const char* format, ...);
@@ -27,7 +27,7 @@ namespace Util {
         Then you will need to manually skip the instruction.
 
         Or, just use my fork of melonDS that does this for you!
-        https://github.com/Basics-V/melonDS/actions
+        https://github.com/Basics-V/melonDS/releases/tag/1.1-bkpt1
     */
     INLINE void Breakpoint() {
         asm volatile ("BKPT #0");
